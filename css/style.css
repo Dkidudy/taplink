@@ -67,3 +67,44 @@ body {
   color: #6a6a6a;
   margin-top: 4px;
 }
+.card {
+  background: #ffffff;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  padding: 20px;
+}
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  max-width: 230px;
+  margin: auto;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  flex-shrink: 1;
+  width: 100%;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  line-height: 15px;
+  gap: 10px;
+}
+.button-icon {
+  height: 30px;
+  width: 50%;
+}
+.button.wats {
+  background-color: #25d366;
+}
+.button.tg {
+  background-color: #0088cc;
+}
